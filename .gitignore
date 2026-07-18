@@ -1,0 +1,6 @@
+venv/
+.env
+__pycache__/
+*.pyc
+received_image.jpg
+voice_message.ogg
